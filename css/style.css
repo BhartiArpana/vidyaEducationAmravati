@@ -61,7 +61,7 @@
     .programme-note{margin:18px auto 0;text-align:center;color:#8b641e;font-weight:800;font-size:14px}
     @media(max-width:760px){.programme-grid{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:480px){.why-grid{grid-template-columns:1fr}}
-    .faculty-photo{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;object-position:center;border-radius:10px;margin:0 auto 18px;background:#f3f5f8}
+    .faculty-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;max-height:none;object-fit:cover;object-position:center top;border-radius:10px;margin:0 auto 18px;background:#f3f5f8}
     .faculty-cards .card{overflow:hidden}.faculty-cards .card h3{margin-top:0}
     .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.why{padding:22px;border-left:3px solid var(--gold);background:#fbfaf7;border-radius:0 12px 12px 0}.why h3{margin:0 0 6px;color:var(--navy);font-size:17px}.why p{margin:0;color:var(--muted);font-size:14px}
     .cta{background:linear-gradient(110deg,#071a35,#12365e);color:white;text-align:center}.cta h2{color:white}.cta p{color:#d4deeb;max-width:650px;margin:0 auto 24px}
@@ -133,3 +133,11 @@
 .faculty-cards.two{grid-template-columns:repeat(2,1fr);max-width:640px}
 @media(max-width:850px){.facts{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.facts{grid-template-columns:1fr}.faculty-cards.two{grid-template-columns:1fr}.page-hero{padding:40px 0 48px}}
+
+/* ===== Courses: 3 equal cards, aligned fees ===== */
+.courses .cards{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.courses .card{display:flex;flex-direction:column}
+.courses .card .course-duration{margin-top:auto;padding-top:12px}
+@media(min-width:851px){.courses .card h3{min-height:2.6em}}
+@media(max-width:850px){.courses .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.courses .cards{grid-template-columns:1fr}}
