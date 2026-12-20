@@ -148,3 +148,7 @@
 /* ===== Two-card programme grid ===== */
 .programme-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px;margin:0 auto}
 @media(max-width:760px){.programme-grid.two{grid-template-columns:1fr}}
+
+/* ===== Hero logo: show the full logo, no cropping ===== */
+.hero-card .monogram{display:flex;align-items:center;justify-content:center}
+.hero-card .monogram img{width:100%;height:100%;object-fit:contain}
